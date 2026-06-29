@@ -1,3 +1,6 @@
+# 今天是第一天，要坚持下去 —————— command+‘/’快速注释
+
+
 def main():
     name = "LLM 算法实习"
     days = 64
@@ -7,4 +10,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    print(True+1)
+    print(False-1)
 
